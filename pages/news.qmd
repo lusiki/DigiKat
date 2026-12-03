@@ -2,7 +2,7 @@
 title: "Obavijesti"
 subtitle: "Novosti, koraci i najave projekta"
 description: "Obavijesti bilježe završene projektne korake i javna događanja DigiKat kronološkim redom, bez isteklih najava."
-date-modified: 2026-08-24
+date-modified: 2026-12-03
 status: "Ažurira se"
 show-freshness: true
 schema-type: "CollectionPage"
@@ -10,6 +10,15 @@ categories: ["Obavijesti", "Projekt DigiKat"]
 ---
 
 ## Novosti i događanja
+
+### Događanja u 2026. godini
+
+<div class="timeline">
+<div class="timeline-item">
+<p><strong>Prosinac 2026</strong> Prezentacija napretka projekta za Dan projekata i znanosti.</p>
+<p><em>Rezultati druge godine provedbe pripremljeni su za Dan projekata i znanosti Hrvatskoga katoličkog sveučilišta, 7. prosinca 2026. Prezentacija je dostupna kao <a href="../assets/prezentacije/digikat-dan-projekata-2026.pdf">PDF</a> i kao <a href="../assets/prezentacije/digikat-dan-projekata-2026.pptx">PowerPoint</a>.</em></p>
+</div>
+</div>
 
 ### Događanja u 2025. godini
 
